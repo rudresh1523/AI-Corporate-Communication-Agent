@@ -1,0 +1,24 @@
+﻿[OK] Database initialized: ./database/app.db
+[OK] Company data loaded from C:\Desktop\AI-Corporate-Agent\backend\data\company_data.json
+[WARN] OpenAI API key not configured
+python : Traceback (most recent call last):
+At line:2 char:35
++ ... c:\Desktop\AI-Corporate-Agent; python -u backend/main.py 2>&1 | Tee-O ...
++                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Desktop\AI-Corporate-Agent\backend\main.py", line 80, in <module>
+    print(f"""
+    ~~~~~^^^^^
+    [GOAL] AI Corporate Communication Agent Starting...
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    \U0001f4ca Database: {settings.DATABASE_PATH}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    """)
+    ^^^^
+  File "C:\Users\rudraaaa\AppData\Local\Programs\Python\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f310' in position 63: character maps to <undefined>

@@ -1,0 +1,487 @@
+{
+  "company": {
+    "name": "Technovate Solutions Inc.",
+    "industry": "Software & Enterprise Solutions",
+    "founded": 2015,
+    "headquarters": "San Francisco, CA",
+    "website": "www.technovate.com",
+    "phone": "+1-800-TECH-SOL",
+    "email": "support@technovate.com",
+    "tagline": "Transforming Business Through Technology"
+  },
+  "departments": {
+    "HR": {
+      "name": "Human Resources",
+      "email": "hr@technovate.com",
+      "phone": "+1-800-TECH-SOL ext 2000",
+      "description": "Employee management and company culture"
+    },
+    "SALES": {
+      "name": "Sales & Account Management",
+      "email": "sales@technovate.com",
+      "phone": "+1-800-TECH-SOL ext 3000",
+      "description": "Client acquisition and account management"
+    },
+    "SUPPORT": {
+      "name": "Customer Support",
+      "email": "support@technovate.com",
+      "phone": "+1-800-TECH-SOL ext 4000",
+      "description": "Customer issue resolution and technical support"
+    },
+    "FINANCE": {
+      "name": "Finance & Billing",
+      "email": "billing@technovate.com",
+      "phone": "+1-800-TECH-SOL ext 5000",
+      "description": "Invoicing, payments, and financial queries"
+    },
+    "PRODUCT": {
+      "name": "Product & Engineering",
+      "email": "product@technovate.com",
+      "phone": "+1-800-TECH-SOL ext 6000",
+      "description": "Product features and technical implementation"
+    },
+    "DEVELOPMENT": {
+      "name": "Software Development",
+      "email": "dev@technovate.com",
+      "phone": "+1-800-TECH-SOL ext 6100",
+      "description": "Backend and frontend development teams"
+    },
+    "DEVOPS": {
+      "name": "DevOps & Infrastructure",
+      "email": "devops@technovate.com",
+      "phone": "+1-800-TECH-SOL ext 6200",
+      "description": "Cloud infrastructure and deployment"
+    },
+    "QA": {
+      "name": "Quality Assurance",
+      "email": "qa@technovate.com",
+      "phone": "+1-800-TECH-SOL ext 6300",
+      "description": "Testing and quality management"
+    },
+    "SECURITY": {
+      "name": "Cybersecurity",
+      "email": "security@technovate.com",
+      "phone": "+1-800-TECH-SOL ext 6400",
+      "description": "Information security and compliance"
+    },
+    "IT": {
+      "name": "IT Operations",
+      "email": "it@technovate.com",
+      "phone": "+1-800-TECH-SOL ext 6500",
+      "description": "Internal IT systems and support"
+    }
+  },
+  "employees": [
+    {
+      "id": "emp-001",
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@technovate.com",
+      "role": "HR Manager",
+      "department": "HR",
+      "phone": "+1-555-0101",
+      "title": "Human Resources Manager",
+      "status": "active",
+      "is_manager": true,
+      "team": ["emp-007", "emp-008"]
+    },
+    {
+      "id": "emp-002",
+      "name": "Michael Chen",
+      "email": "michael.chen@technovate.com",
+      "role": "Support Lead",
+      "department": "SUPPORT",
+      "phone": "+1-555-0102",
+      "title": "Customer Support Lead",
+      "status": "active",
+      "is_manager": true,
+      "team": ["emp-005", "emp-009", "emp-010"]
+    },
+    {
+      "id": "emp-003",
+      "name": "Jessica Williams",
+      "email": "jessica.williams@technovate.com",
+      "role": "Sales Director",
+      "department": "SALES",
+      "phone": "+1-555-0103",
+      "title": "Senior Sales Director",
+      "status": "active",
+      "is_manager": true,
+      "team": ["emp-011", "emp-012"]
+    },
+    {
+      "id": "emp-004",
+      "name": "David Martinez",
+      "email": "david.martinez@technovate.com",
+      "role": "Finance Manager",
+      "department": "FINANCE",
+      "phone": "+1-555-0104",
+      "title": "Finance & Billing Manager",
+      "status": "active",
+      "is_manager": true,
+      "team": ["emp-013"]
+    },
+    {
+      "id": "emp-005",
+      "name": "Emily Roberts",
+      "email": "emily.roberts@technovate.com",
+      "role": "Support Specialist",
+      "department": "SUPPORT",
+      "phone": "+1-555-0105",
+      "title": "Technical Support Specialist",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-002"
+    },
+    {
+      "id": "emp-006",
+      "name": "James Anderson",
+      "email": "james.anderson@technovate.com",
+      "role": "Product Manager",
+      "department": "PRODUCT",
+      "phone": "+1-555-0106",
+      "title": "Product Manager",
+      "status": "active",
+      "is_manager": true,
+      "team": ["emp-014", "emp-015"]
+    },
+    {
+      "id": "emp-007",
+      "name": "Rachel Green",
+      "email": "rachel.green@technovate.com",
+      "role": "HR Specialist",
+      "department": "HR",
+      "phone": "+1-555-0107",
+      "title": "HR Specialist",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-001"
+    },
+    {
+      "id": "emp-008",
+      "name": "Christopher Lee",
+      "email": "christopher.lee@technovate.com",
+      "role": "Recruiter",
+      "department": "HR",
+      "phone": "+1-555-0108",
+      "title": "Senior Recruiter",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-001"
+    },
+    {
+      "id": "emp-009",
+      "name": "Sophia Patel",
+      "email": "sophia.patel@technovate.com",
+      "role": "Support Specialist",
+      "department": "SUPPORT",
+      "phone": "+1-555-0109",
+      "title": "Technical Support Specialist",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-002"
+    },
+    {
+      "id": "emp-010",
+      "name": "Marcus Johnson",
+      "email": "marcus.johnson@technovate.com",
+      "role": "Support Engineer",
+      "department": "SUPPORT",
+      "phone": "+1-555-0110",
+      "title": "Senior Support Engineer",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-002"
+    },
+    {
+      "id": "emp-011",
+      "name": "Amanda Brown",
+      "email": "amanda.brown@technovate.com",
+      "role": "Account Executive",
+      "department": "SALES",
+      "phone": "+1-555-0111",
+      "title": "Account Executive",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-003"
+    },
+    {
+      "id": "emp-012",
+      "name": "Robert Davis",
+      "email": "robert.davis@technovate.com",
+      "role": "Account Executive",
+      "department": "SALES",
+      "phone": "+1-555-0112",
+      "title": "Senior Account Executive",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-003"
+    },
+    {
+      "id": "emp-013",
+      "name": "Lisa Anderson",
+      "email": "lisa.anderson@technovate.com",
+      "role": "Accountant",
+      "department": "FINANCE",
+      "phone": "+1-555-0113",
+      "title": "Senior Accountant",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-004"
+    },
+    {
+      "id": "emp-014",
+      "name": "Kevin White",
+      "email": "kevin.white@technovate.com",
+      "role": "Senior Developer",
+      "department": "DEVELOPMENT",
+      "phone": "+1-555-0114",
+      "title": "Senior Software Developer",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-006"
+    },
+    {
+      "id": "emp-015",
+      "name": "Nina Singh",
+      "email": "nina.singh@technovate.com",
+      "role": "Full Stack Developer",
+      "department": "DEVELOPMENT",
+      "phone": "+1-555-0115",
+      "title": "Full Stack Developer",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-006"
+    },
+    {
+      "id": "emp-016",
+      "name": "Alex Torres",
+      "email": "alex.torres@technovate.com",
+      "role": "DevOps Engineer",
+      "department": "DEVOPS",
+      "phone": "+1-555-0116",
+      "title": "Senior DevOps Engineer",
+      "status": "active",
+      "is_manager": true,
+      "team": ["emp-017"]
+    },
+    {
+      "id": "emp-017",
+      "name": "Grace Wu",
+      "email": "grace.wu@technovate.com",
+      "role": "Cloud Engineer",
+      "department": "DEVOPS",
+      "phone": "+1-555-0117",
+      "title": "Cloud Infrastructure Engineer",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-016"
+    },
+    {
+      "id": "emp-018",
+      "name": "Thomas Bell",
+      "email": "thomas.bell@technovate.com",
+      "role": "QA Lead",
+      "department": "QA",
+      "phone": "+1-555-0118",
+      "title": "QA Team Lead",
+      "status": "active",
+      "is_manager": true,
+      "team": ["emp-019", "emp-020"]
+    },
+    {
+      "id": "emp-019",
+      "name": "Victoria Gray",
+      "email": "victoria.gray@technovate.com",
+      "role": "QA Engineer",
+      "department": "QA",
+      "phone": "+1-555-0119",
+      "title": "QA Automation Engineer",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-018"
+    },
+    {
+      "id": "emp-020",
+      "name": "Nathan Hall",
+      "email": "nathan.hall@technovate.com",
+      "role": "QA Engineer",
+      "department": "QA",
+      "phone": "+1-555-0120",
+      "title": "QA Manual Tester",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-018"
+    },
+    {
+      "id": "emp-021",
+      "name": "Olivia Scott",
+      "email": "olivia.scott@technovate.com",
+      "role": "Security Manager",
+      "department": "SECURITY",
+      "phone": "+1-555-0121",
+      "title": "Information Security Manager",
+      "status": "active",
+      "is_manager": true,
+      "team": ["emp-022"]
+    },
+    {
+      "id": "emp-022",
+      "name": "Patrick Moore",
+      "email": "patrick.moore@technovate.com",
+      "role": "Security Engineer",
+      "department": "SECURITY",
+      "phone": "+1-555-0122",
+      "title": "Security Engineer",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-021"
+    },
+    {
+      "id": "emp-023",
+      "name": "Diane Clark",
+      "email": "diane.clark@technovate.com",
+      "role": "IT Manager",
+      "department": "IT",
+      "phone": "+1-555-0123",
+      "title": "IT Operations Manager",
+      "status": "active",
+      "is_manager": true,
+      "team": ["emp-024", "emp-025"]
+    },
+    {
+      "id": "emp-024",
+      "name": "Brandon Lewis",
+      "email": "brandon.lewis@technovate.com",
+      "role": "IT Specialist",
+      "department": "IT",
+      "phone": "+1-555-0124",
+      "title": "Systems Administrator",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-023"
+    },
+    {
+      "id": "emp-025",
+      "name": "Hannah Martin",
+      "email": "hannah.martin@technovate.com",
+      "role": "IT Specialist",
+      "department": "IT",
+      "phone": "+1-555-0125",
+      "title": "Network Administrator",
+      "status": "active",
+      "is_manager": false,
+      "manager_id": "emp-023"
+    }
+  ],
+  "clients": [
+    {
+      "id": "client-001",
+      "company_name": "Acme Corporation",
+      "industry": "Manufacturing",
+      "email": "contact@acme.com",
+      "phone": "+1-555-1001",
+      "status": "active",
+      "contract_type": "Enterprise",
+      "account_manager_id": "emp-003",
+      "support_contact": "Michael Chen"
+    },
+    {
+      "id": "client-002",
+      "company_name": "Global Finance Ltd",
+      "industry": "Financial Services",
+      "email": "support@globalfinance.com",
+      "phone": "+1-555-1002",
+      "status": "active",
+      "contract_type": "Premium",
+      "account_manager_id": "emp-003",
+      "support_contact": "Michael Chen"
+    },
+    {
+      "id": "client-003",
+      "company_name": "Blue Ocean Retail",
+      "industry": "Retail & E-commerce",
+      "email": "it@blueocean.com",
+      "phone": "+1-555-1003",
+      "status": "active",
+      "contract_type": "Standard",
+      "account_manager_id": "emp-003",
+      "support_contact": "Emily Roberts"
+    },
+    {
+      "id": "client-004",
+      "company_name": "NextGen Healthcare",
+      "industry": "Healthcare",
+      "email": "admin@nextgenhc.com",
+      "phone": "+1-555-1004",
+      "status": "active",
+      "contract_type": "Enterprise",
+      "account_manager_id": "emp-003",
+      "support_contact": "Michael Chen"
+    }
+  ],
+  "faq": {
+    "general": [
+      {
+        "question": "What is Technovate Solutions?",
+        "answer": "Technovate Solutions is a leading enterprise software company providing cloud-based solutions for digital transformation. We serve over 500 companies globally."
+      },
+      {
+        "question": "How can I contact support?",
+        "answer": "You can reach our support team at support@technovate.com or call +1-800-TECH-SOL ext 4000. We're available Monday-Friday, 9 AM - 6 PM EST."
+      },
+      {
+        "question": "What are your business hours?",
+        "answer": "Monday to Friday: 9:00 AM - 6:00 PM EST. For emergencies, call +1-800-TECH-SOL and press option 1."
+      }
+    ],
+    "hr": [
+      {
+        "question": "How do I apply for a job?",
+        "answer": "Visit our careers page at www.technovate.com/careers or send your resume to hr@technovate.com. We review applications on a rolling basis."
+      },
+      {
+        "question": "What are the employee benefits?",
+        "answer": "We offer comprehensive health insurance, 401(k) matching, flexible work arrangements, professional development, and 20 days PTO annually."
+      },
+      {
+        "question": "Who is the HR Manager?",
+        "answer": "Our HR Manager is Sarah Johnson. You can reach her at sarah.johnson@technovate.com or +1-555-0101."
+      }
+    ],
+    "billing": [
+      {
+        "question": "How do I pay my invoice?",
+        "answer": "You can pay via credit card, bank transfer, or check. Visit your client portal at portal.technovate.com or contact our billing team at billing@technovate.com."
+      },
+      {
+        "question": "How do I request a refund?",
+        "answer": "All refund requests require escalation to our Finance Manager. Contact David Martinez at david.martinez@technovate.com or billing@technovate.com."
+      },
+      {
+        "question": "When is my invoice due?",
+        "answer": "Invoice terms are typically Net 30. Payment due date is shown on your invoice. For questions, contact billing@technovate.com."
+      }
+    ],
+    "technical": [
+      {
+        "question": "Is your service available 24/7?",
+        "answer": "Our platform has 99.9% uptime. Support team is available Monday-Friday 9 AM-6 PM EST. For urgent issues, call +1-800-TECH-SOL ext 1."
+      },
+      {
+        "question": "How do I reset my password?",
+        "answer": "Click 'Forgot Password' on the login page or contact support@technovate.com. Password reset links expire after 24 hours."
+      },
+      {
+        "question": "What is your data security policy?",
+        "answer": "We comply with SOC 2 Type II, ISO 27001, and GDPR. All data is encrypted in transit and at rest. For details, see www.technovate.com/security."
+      }
+    ]
+  },
+  "routing_rules": {
+    "hr_keywords": ["hr", "human resources", "employment", "benefits", "payroll", "leave", "vacation", "sick", "hiring"],
+    "support_keywords": ["issue", "problem", "help", "error", "bug", "not working", "crash", "feature"],
+    "billing_keywords": ["invoice", "payment", "refund", "bill", "charge", "subscription", "pricing"],
+    "sales_keywords": ["quote", "proposal", "meeting", "demo", "trial", "contract", "deal"],
+    "technical_keywords": ["api", "integration", "authentication", "code", "deployment", "configuration"]
+  }
+}
